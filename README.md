@@ -1,5 +1,11 @@
 # Rota
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-rota — Build the rota, catch the clashes, see the load, print it — no pay is calculated." width="100%">
+</p>
+<!-- visual:end -->
+
 Build the rota, catch the clashes, see the load, print it. **No pay is calculated.**
 
 - **Demo (the app itself):** https://drsamonline.github.io/app-rota/play/index.html
