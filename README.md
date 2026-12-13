@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-rota — Build the rota, catch the clashes, see the load, print it — no pay is calculated." width="100%">
+  <img src="assets/readme/card.svg" alt="app-rota: Build the rota, catch the clashes, see the load, print it - no pay is calculated." width="100%">
 </p>
 <!-- visual:end -->
 
