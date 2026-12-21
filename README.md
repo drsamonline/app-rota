@@ -83,6 +83,12 @@ node tests/ui-tests.js        # the page in jsdom — 27 assertions (needs the d
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+100 passed, 0 failed
+```
+
 Mutation-tested six ways on 25/11/2026, each red: a clash that can be saved (1 failure), consecutive
 days not counted (7 after the fixture was guarded), gaps hidden (3), an unentitled swap allowed (6),
 a corrupt rota merged (3), and a pay calculation added (1). Three of the six crashed the suite before
